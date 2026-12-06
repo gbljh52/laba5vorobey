@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="head">
+        <a href="index.html"><img src="media/logo.png" width="70" height="70" alt=""></a>
+        <nav class="d-flex gap-5">
+            <a href="" class="fs-4">О нас</a>
+            <a href="uslugi.html" class="fs-4">Направления</a>
+        </nav>
+        <a href="zapis.html"><button class="btn btn-success">Записаться</button></a>
+    </header>
+    <main class="d-flex flex-column">
+        <h3 class="fs-4 text-center mt-3">Направления</h3>
+        <div class="row row-cols-4">
+            <div class="col p-2">
+                <div class="rounded d-flex flex-column bg-secondary">
+                    <img class="rounded-top img" src="media/tango.jpg" alt="tango">
+                    <p class="text-light m-2">Аргентинское танго от 800 руб.</p>
+                </div>
+            </div>
+            <div class="col p-2">
+                <div class="rounded d-flex flex-column bg-secondary">
+                    <img class="rounded-top img" src="media/latina.png" alt="latina">
+                    <p class="text-light m-2">Латина от 625 руб.</p>
+                </div>
+            </div>
+            <div class="col p-2">
+                <div class="rounded d-flex flex-column bg-secondary">
+                    <img class="rounded-top img" src="media/unnamed.jpg" alt="foxtrot">
+                    <p class="text-light m-2">Фокстрот от 300 руб.</p>
+                </div>
+            </div>
+            <div class="col p-2">
+                <div class="rounded d-flex flex-column bg-secondary">
+                    <img class="rounded-top img" src="media/hqdefault.jpg" alt="foxtrot">
+                    <p class="text-light m-2">Венский вальс от 900 руб.</p>
+                </div>
+            </div>
+        </div>
+        <div class="plusses row row-cols-3 mx-3">
+            <div class="col text-light ">
+                <div class="m-3 p-2 bg-secondary rounded-3">
+                    <p>
+                        Аргентинское танго – это квинтэссенция страсти. Мало найдется танцев, которые так же сближают
+                        партнеров, как этот. Уже аргентинское танго покоряет сердца танцоров, которые преданно и
+                        навсегда влюбляются в эти движения и эмоции, и зрителей, которым передается волна куража со
+                        сцены.
+
+                    </p>
+                </div>
+            </div>
+            <div class="col text-light ">
+                <div class="m-3 p-2 bg-secondary rounded-3">
+                    <p>
+                        Латина – это микс различных танцев, таких как бачата, сальса, мамбо, ча-ча-ча, румба и так
+                        далее. Обычно под латиной подразумевается парное исполнение, однако есть и такое направление,
+                        как соло-латина, где танцор выступает в одиночестве.
+                    </p>
+                </div>
+            </div>
+            <div class="col text-light ">
+                <div class="m-3 p-2 bg-secondary rounded-3">
+                    <p>
+                        Фокстрот – очень романтичный парный танец, входящий в европейскую спортивную бальную программу.
+                        Он отличается плавностью и мягкостью движений, их свободой и маневренностью. Увидев фокстрот
+                        однажды, в него нельзя не влюбиться.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <h3 class="text-center">Уровни подготовки</h3>
+        <div class="plusses row row-cols-3 mx-3">
+            <div class="col text-light ">
+                <div class="m-3 p-2 bg-secondary rounded-3">
+                    <p>
+                        Начальный: Если Вы делаете первые шаги в освоении танца. Занятия
+                        проводятся в группе.
+                    </p>
+                </div>
+            </div>
+            <div class="col text-light ">
+                <div class="m-3 p-2 bg-secondary rounded-3">
+                    <p>
+                        Базовый: Если Вы знакомы с каким-либо танцевальным
+                        направлением. Занятия проводятся в мини группах (2-3 человека).
+                    </p>
+                </div>
+            </div>
+            <div class="col text-light ">
+                <div class="m-3 p-2 bg-secondary rounded-3">
+                    <p>
+                        Продвинутый: Необходим для совершенствования навыков и
+                        предназначен для более опытных танцоров. Индивидуальные занятия с
+                        персональным педагогом.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <h3 class="fs-4 text-center mt-3">Калькулятор</h3>
+        <div class="d-flex flex-column justify-content-center align-items-center">
+            <div class="rounded p-2 mb-4 bg-secondary">
+                <div class="d-flex flex-column">
+                    <p>Направление</p>
+                    <select name="" id="select1">
+                        <option value="tango">Аргентинское танго</option>
+                        <option value="latina">Латина</option>
+                        <option value="fox">Фокстрот</option>
+                        <option value="vals">Венский вальс</option>
+                    </select>
+                </div>
+                <div class="d-flex flex-column">
+                    <p>Уровень подготовки</p>
+                    <select name="" id="select2">
+                        <option value="nach">Начальный</option>
+                        <option value="base">Базовый</option>
+                        <option value="profi">Продвинутый</option>
+                    </select>
+                </div>
+                <button onclick="Calculate()" class="btn btn-success mt-2 w-100">Узнать ценну</button>
+                <p id="price">Цена: </p>
+            </div>
+        </div>
+    </main>
+    <footer class="footer d-flex px-3 justify-content-between align-items-center">
+        <p class="text-center text-light mt-2">Улица ленина 67</p>
+        <p class="text-center text-light mt-2">8 900 000 00 00</p>
+        <p class="text-center text-light mt-2">С любовью</p>
+    </footer>
+    <script>
+        const uslugi2 = {
+            'nach': {
+                'tango': 800,
+                'latina': 625,
+                'fox': 400,
+                'vals': 900
+            },
+            'base': {
+                'tango': 900,
+                'latina': 700,
+                'fox': 480,
+                'vals': 950
+            },
+            'profi': {
+                'tango': 1000,
+                'latina': 780,
+                'fox': 600,
+                'vals': 1200
+            }
+        }
+
+        const Calculate = () => {
+            const value1 = document.getElementById('select1').value
+            const value2 = document.getElementById('select2').value
+            const el = document.getElementById('price')
+            el.innerText = `Цена: ${uslugi2[value2][value1]}`
+        }
+    </script>
+</body>
+
+</html>
